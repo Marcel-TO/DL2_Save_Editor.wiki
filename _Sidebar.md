@@ -1,4 +1,0 @@
-- [[Getting-Started-with-the-Editor]]
-  - [Overview](Getting-Started-with-the-Editor#overview)
-  - [Prerequisites](Getting-Started-with-the-Editor#prerequisites)
-  - [Last Words](Getting-Started-with-the-Editor#last-words)
