@@ -32,10 +32,10 @@ Welcome to the official DL2 Save Editor Github Wiki. We are thrilled to present 
 ## Getting Started
 If you want to test out the Editor yourself, feel free to download the Application inside the release and visit the Tutorial + QnA for further details.
 <p align="center">
-  <a href="./Tutorial.md">
+  <a href="Tutorial">
     <img alt="Static Badge" src="https://img.shields.io/badge/Visit-Tutorial-899994?style=for-the-badge&logo=readthedocs&logoColor=fff">
   </a>
-  <a href="./CommonlyAskedQuestions.md">
+  <a href="Commonly-Asked-Questions-(QnA)">
     <img alt="Static Badge" src="https://img.shields.io/badge/Visit-QnA-899994?style=for-the-badge&logo=readthedocs&logoColor=fff">
   </a>
 </p>
