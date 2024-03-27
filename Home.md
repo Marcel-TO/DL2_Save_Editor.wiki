@@ -1,3 +1,7 @@
+<p align="right">
+  <img alt="Logo" src="https://github.com/Marcel-TO/DL2_Save_Editor/blob/main/savegame-editor/src-tauri/icons/128x128.png"></img>
+</p>
+
 # Empowering Gamers, Unleashing Possibilities
 
 *Greetings Pilgrims!*
