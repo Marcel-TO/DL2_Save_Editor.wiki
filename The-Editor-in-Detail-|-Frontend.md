@@ -9,7 +9,7 @@ Suggested setup:
   - VS Code Extension: React
 
 # Where can I find the source code of the frontend?
-At first it might seem like there are so many folders and files. But where can I find the ones I actually need?
+At first it might seem like there are too many folders and files. But where can I find the ones I actually need?
 Inside the `savegame-editor` directory you will find 2 different `src` files (`src` and `src-tauri`). 
 
 - `src`: Contains the Frontend (UI)
@@ -36,7 +36,7 @@ This directory contains all images you want to use inside the editor.
 ## App.css / styles.css
 > _savegame-editor/src/*.css_
 
-They contain the CSS styles speciically for the App.tsx or main.tsx. Those files are for the root components and only need adjustements when changing something for the whole editor (like for example: font)
+They contain the CSS styles specifically for the `App.tsx` or `main.tsx`. Those files are for the root components and only need adjustments when changing something for the whole editor (like for example: font)
 
 ## main.tsx
 > _savegame-editor/src/main.tsx_
@@ -46,7 +46,7 @@ This file serves as the entry point for the application. It typically renders th
 ## App.tsx
 > _savegame-editor/src/App.tsx_
 
-This file contains the main component of the application. It also includes routing logic and state management setup. To add more routing options, please follow dedicated section [Routing inside the editor](#routing-inside-the-editor) to learn more.
+This file contains the main component of the application. It also includes routing logic and a state management setup. To add more routing options, please follow dedicated section [Routing inside the editor](#routing-inside-the-editor) to learn more.
 
 ## The other files (components, models, pages)
 The other directories contain different elements of the editor.
@@ -87,7 +87,7 @@ To add a new page to the router, simply import the new page and create a new rou
 ```
 
 
-Now if the editor gets sent to a new route that is called `/new-page` it will load the new page component.
+Now if the editor gets directed to a new route that is called `/new-page` it will load the new page component.
 
 
 # How does the Navbar work?
@@ -98,7 +98,7 @@ The navigation tool for navigating between pages is being displayed at the left 
 <img height="300" alt="image" src="https://github.com/Marcel-TO/DL2_Save_Editor/assets/91308057/908ac2a5-79d5-4022-81ca-31a042185917">
 
 
-But how can you change an element or add another to the navbar? Since the Navbar iterates through lists, you basically just have to enter a new element to the list. For editing purpose is only the part from line >130 interesting.
+But how can you change an element or add another to the Navbar? Since the Navbar iterates through lists, you basically just have to enter a new element to the list. For editing purpose is only the part from line >130 interesting.
 
 Here an example of the `infoPages` section:
 ```tsx
@@ -108,14 +108,14 @@ const infoPages: [string, JSX.Element, string, boolean][] = [
 ];
 ```
 
-Each element contains of 4 components. The first element is the name of the page. For example **_Home_** or **_Info_**. The second component is the Icon that gets displayed on the navbar. If you want to change the icons, feel free to browse through [MUI Material Icons](https://mui.com/material-ui/material-icons/). The third component is the link to the dedicated page. The example in the [Routing inside the editor](#routing-inside-the-editor) chapter would be as displayed `/new-page`. And the last component represents the `isDisabled` variable. If set to `true` the navbar item will be grayed out and not selectable.
+Each element contains of 4 components. The first element is the name of the page. For example **_Home_** or **_Info_**. The second component is the Icon that gets displayed on the Navbar. If you want to change the icons, feel free to browse through [MUI Material Icons](https://mui.com/material-ui/material-icons/). The third component is the link to the dedicated page. The example in the [Routing inside the editor](#routing-inside-the-editor) chapter would be as displayed `/new-page`. And the last component represents the `isDisabled` variable. If set to `true` the Navbar item will be dark and not selectable.
 
 # How is a page set up?
 > _savegame-editor/src/pages/new-page/new-page.tsx_
 
 The structure of a page will be demonstrated with the ongoing new-page example.
 
-As explained in the previous chapter [What to do in `src`?](#what-to-do-in-src), if you want a global css format, you can use the `styles.css`. Since every page has to be the same positio, size and proportion, every page uses the same class called `container` which is set inside the `styles.css`.
+As explained in the previous chapter [What to do in `src`?](#what-to-do-in-src), if you want a global css format, you can use the `styles.css`. Since every page has to be the same position, size and proportion, every page uses the same class called `container` which is set inside the `styles.css`.
 
 ```css
 .container {
@@ -130,7 +130,7 @@ As explained in the previous chapter [What to do in `src`?](#what-to-do-in-src),
 }
 ```
 
-Lets start with preparing the page and including the navbar for the page:
+Lets start with preparing the page and including the Navbar for the page:
 ```tsx
 import './new-page.css'
 import { NavbarDrawer } from '../../components/navbar-drawer/navbar-drawer'
@@ -146,11 +146,11 @@ export const NewPage = (): JSX.Element => {
 }
 ```
 
-At first it may seem strange why the navbar has 2 properties. `pagename` and `pagecontent`. The following image will help explaining the situation.
+At first it may seem strange why the Navbar has 2 properties. `pagename` and `pagecontent`. The following image will help explaining the situation.
 
 <img width="1439" alt="image" src="https://github.com/Marcel-TO/DL2_Save_Editor/assets/91308057/b782962c-d943-495f-8860-ed930b38ee56">
 
-Square 1 inside the image is the page name that you enter in the `pagename` property and square 2 inside the image is the content of the page. But why are the properties inside the navbar you may ask? Well you can view the navbar as a drawer container that opens and closes (The animation that happens when you increase the width of the sidebar). The content has to adjust to the width left after the increase of the sidebar. Therefore the navbar-drawer stretches across the whole screen and contains the pagecontent inside.
+Square 1 inside the image is the page name that you enter in the `pagename` property and square 2 inside the image is the content of the page. But why are the properties inside the Navbar you may ask? Well you can view the Navbar as a drawer container that opens and closes (The animation that happens when you increase the width of the sidebar). The content has to adjust to the width left after the increase of the sidebar. Therefore the navbar-drawer stretches across the whole screen and contains the pagecontent inside.
 
 In the example block above the content of the new page is only a header with the text "Welcome to New Page". Lets create a bit more complex page content:
 
@@ -190,7 +190,7 @@ export const NewPage = (): JSX.Element => {
 # How to use the savefile properties for a new page
 > _savegame-editor/src/pages/new-page/new-page.tsx_
 
-In the previous example we explained how a new page is being implemented into the editor and how to customize the content of the new page. But what if you want to display or change something from the save? How can you link the current selected save to your new page?
+In the previous example we explained how a new page is being implemented into the editor and how to customise the content of the new page. But what if you want to display or change something from the save? How can you link the current selected save to your new page?
 
 In this case we take advantage of reacts `useState` hook. With this hook you can not only declare a value, but also create a function to change the value. For further explanations, please read the following documentation: [State-Hook](https://legacy.reactjs.org/docs/hooks-state.html)
 
@@ -225,7 +225,7 @@ export const NewPageContent = ({currentSaveFile, setCurrentSaveFile}: {currentSa
 }
 ```
 
-And the route where the page gets initialized:
+And the route where the page gets initialised:
 ```tsx
 (<Route path={'/new-page'} element={<NewPage currentSaveFile={currentSaveFile} setCurrentSaveFile={setCurrentSaveFile}/>}></Route>),
 ```
