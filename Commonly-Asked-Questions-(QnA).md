@@ -38,3 +38,6 @@ As explained inside [Tutorial](Tutorial#how-to-edit-inventory-items) the seed is
 - The "godmode" armor. It has nearly max damage resistance and on top of that very good stamina cost reduction.
   - Level: `4096`
   - Seed: `60184`
+
+## I heard that you can make items infinite. But how can I achieve this?
+As of the current patch version (1.46) you can use the editor to make your throwables or consumables infinite. Just swap the desired item with an item from the opposite section. So for example if you put one of the boosters into the accessories section, or throwable into the consumble section, this item will be infinite.
