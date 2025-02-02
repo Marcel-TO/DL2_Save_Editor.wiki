@@ -8,6 +8,9 @@
 
 Welcome to the official DL2 Save Editor Github Wiki. We are thrilled to present the first Open-Source Save Editor for the Videogame ***Dying Light 2***. This tool allows players to take control of their game saves, unlocking a realm of possibilities and customization.
 
+![image](https://github.com/user-attachments/assets/da5db2bb-75fd-43ce-9cc4-4de3c2d3215d)
+
+
 
 ## What has the Editor to offer?
 1. It is fully open source, fostering a collaborative environment where fellow gamers and developers alike can contribute to its evolution.
